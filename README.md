@@ -11,7 +11,7 @@ A neo-brutalist, maximalist developer portfolio — bold colors, hard shadows, a
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-![Portfolio Preview](images/preview.png)
+![Portfolio Preview](images/favicon-32.png)
 
 </div>
 
@@ -50,34 +50,6 @@ I focus on **clean code**, snappy high-performance interfaces, and digital exper
 | **Demo Builders Website** | High-converting site for construction companies to showcase projects and generate leads via WhatsApp. | [Live](https://harshvadgave.github.io/demobuilderwebsite/pages/) · [Code](https://github.com/HarshVadgave/demobuilderwebsite) |
 | **CSSGen Studio** | Free developer toolkit for glassmorphism, neumorphism, and complex CSS shadows with copy-to-clipboard. | [Live](https://harshvadgave.github.io/cssgen/) · [Code](https://github.com/HarshVadgave/cssgen) |
 | **Cypher Decoding Game** | Interactive Caesar-cipher puzzle game with 4 difficulty levels. | [Live](https://harshvadgave.github.io/cypher-game/) · [Code](https://github.com/HarshVadgave/cypher-game) |
-
-## 📂 Project Structure
-
-```
-├── index.html          # Main page
-├── css/                # Stylesheets
-├── js/                 # Scripts
-├── images/             # Logo, profile photo, project screenshots
-└── README.md
-```
-
-> Adjust this tree to match your actual folder layout.
-
-## 🏃 Run Locally
-
-```bash
-# 1. Clone the repository
-git clone https://github.com/HarshVadgave/<your-repo-name>.git
-
-# 2. Move into the folder
-cd <your-repo-name>
-
-# 3. Open index.html in your browser
-# or start a local server:
-npx serve .
-```
-
-No build step required — it's plain HTML, CSS, and JavaScript.
 
 ## 🌐 Deployment
 
